@@ -12,7 +12,7 @@ An experimental Reinforcement Learning project comparing standard **PPO** traini
 * Stable-Baselines3
 * PyTorch
 
-* ![Landing Result](landing.png)
+![Landing Result](https://github.com/Yaser-Ai-19/LunarLander-Reward-Shaping/blob/main/اسم_الصورة_بالضبط?raw=true)
   
 
 ## How to Run
