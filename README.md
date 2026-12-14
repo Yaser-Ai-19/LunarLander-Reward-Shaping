@@ -12,9 +12,12 @@ An experimental Reinforcement Learning project comparing standard **PPO** traini
 * Stable-Baselines3
 * PyTorch
 
+* ![Landing Result](landing.png)
+  
+
 ## How to Run
 ```bash
 pip install swig "gymnasium[box2d]" stable-baselines3
 python lunar_lander_rl.py
 
-![Landing Result](landing.png)
+
