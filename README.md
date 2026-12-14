@@ -11,8 +11,6 @@ An experimental Reinforcement Learning project comparing standard **PPO** traini
 * Gymnasium (`Box2D`)
 * Stable-Baselines3
 * PyTorch
-
-![Landing Result](https://github.com/Yaser-Ai-19/LunarLander-Reward-Shaping/blob/main/اسم_الصورة_بالضبط?raw=true)
   
 
 ## How to Run
